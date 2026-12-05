@@ -9,7 +9,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 /* Scripts */
 import type { DropdownButtonAttributesType, DropdownProps, DropdownButtonProps, DropdownContentProps } from './scripts/dropdown-types';
 import { useClickOutside } from './scripts/dropdown-hooks';
-import { useFormattedId } from '@displaycoffee/scripts/hooks';
+import { useFormattedId } from '@displaycoffee/alexandria/hooks';
 
 /* Components */
 import { Button } from '@/components/forms/Forms';

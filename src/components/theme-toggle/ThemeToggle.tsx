@@ -4,7 +4,7 @@
 import './styles/theme-toggle.scss';
 
 /* Packages */
-import type { ThemeMode } from '@displaycoffee/tokens';
+import type { ThemeMode } from '@displaycoffee/alexandria/tokens';
 import { useSyncExternalStore } from 'react';
 
 /* Scripts */

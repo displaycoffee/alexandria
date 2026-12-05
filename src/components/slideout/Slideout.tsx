@@ -8,7 +8,7 @@ import { useRef, useState } from 'react';
 
 /* Scripts */
 import type { SlideoutProps, SlideoutTouchType, SlideoutTouchRefType } from './scripts/slideout-types';
-import { useFormattedId, useRespond } from '@displaycoffee/scripts/hooks';
+import { useFormattedId, useRespond } from '@displaycoffee/alexandria/hooks';
 import { context } from '@/context/scripts/context';
 import { slideout } from './scripts/slideout';
 
