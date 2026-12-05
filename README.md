@@ -12,11 +12,11 @@ This is named after the kingdom in the game Final Fantasy IX -- home to Princess
 
 ### Build scripts
 
-The build scripts come from [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria) and [`@displaycoffee/tokens`](https://www.npmjs.com/package/@displaycoffee/tokens), and are run through the commands in `package.json`.
+The build scripts come from [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria), and are run through the commands in `package.json`.
 
 - **alexandria dev** - Runs `npm run dev`: builds tokens and icons, starts `next dev --experimental-https`, and rebuilds them when their source files change. Extra arguments are passed to Next, e.g. `npm run dev -- --port 3001`.
 - **alexandria icons** - Builds `src/_core/data/icons.ts` from the icon names in `src/_core/data/icons.json`, so only those icons are bundled.
-- **tokens-generate** - Compiles all tokens from `src/_core/tokens` into `src/_core/styles/_root.scss` (CSS custom properties, including dark mode), `src/_core/styles/_theme.scss` (Sass variables), and `src/_core/tokens/theme.json` (resolved values for scripts).
+- **alexandria tokens** - Runs `tokens-generate` from `@displaycoffee/common`, which compiles all tokens from `src/_core/tokens` into `src/_core/styles/_root.scss` (CSS custom properties, including dark mode), `src/_core/styles/_theme.scss` (Sass variables), and `src/_core/tokens/theme.json` (resolved values for scripts).
 
 ### src
 
@@ -29,8 +29,8 @@ The build scripts come from [`@displaycoffee/alexandria`](https://www.npmjs.com/
 - **Server and client components** - Components are server components by default. Pieces that need hooks, event handlers, or the browser are split into `*Client.tsx` files next to them (e.g. `FormsClient.tsx`, `NavigationClient.tsx`) and imported from there directly.
 - `_core` directory holds functions, data, tokens, and styles used throughout the app.
     - **data** - These scripts read `src/_core/tokens/theme.json` (and `package.json` for `site.ts`) and shape it for the app. `icons.json` lists the icons to bundle; don't edit `icons.ts` by hand.
-    - **scripts** - Helper functions, variables, and global TypeScript definitions are here. Shared utils and hooks come from [`@displaycoffee/scripts`](https://www.npmjs.com/package/@displaycoffee/scripts).
-    - **styles** - `_root.scss` and `_theme.scss` are generated from tokens. If you edit these, the changes will be removed later when generation happens again. Sass helper mixins and functions come from [`@displaycoffee/styles`](https://www.npmjs.com/package/@displaycoffee/styles), e.g. `@use '@displaycoffee/styles/mixins';`. `src` is a Sass load path, so project styles are imported without relative paths, e.g. `@use '_core/styles/_theme';`.
+    - **scripts** - Helper functions, variables, and global TypeScript definitions are here. Shared utils and hooks come from [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria) (forwarded from [`@displaycoffee/common`](https://www.npmjs.com/package/@displaycoffee/common)), e.g. `@displaycoffee/alexandria/hooks`.
+    - **styles** - `_root.scss` and `_theme.scss` are generated from tokens. If you edit these, the changes will be removed later when generation happens again. Sass helper mixins and functions come from [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria) (forwarded from [`@displaycoffee/common`](https://www.npmjs.com/package/@displaycoffee/common)), e.g. `@use 'pkg:@displaycoffee/alexandria/mixins';`. `src` is a Sass load path, so project styles are imported without relative paths, e.g. `@use '_core/styles/_theme';`.
     - **tokens** - The place to customize design tokens. They work the same as in Burmecia (see its README for the `$extensions` options and theme settings).
 
 ### other
@@ -41,4 +41,4 @@ The build scripts come from [`@displaycoffee/alexandria`](https://www.npmjs.com/
 ### Built with
 
 ![Built with](https://skillicons.dev/icons?i=nextjs,react,ts,css,sass)<br />
-Also uses Style Dictionary, Iconify with Lucide, ESLint, and Prettier, along with [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria), [`@displaycoffee/scripts`](https://www.npmjs.com/package/@displaycoffee/scripts), [`@displaycoffee/styles`](https://www.npmjs.com/package/@displaycoffee/styles), and [`@displaycoffee/tokens`](https://www.npmjs.com/package/@displaycoffee/tokens) from [project-kit](https://github.com/displaycoffee/project-kit).
+Also uses Style Dictionary, Iconify with Lucide, ESLint, and Prettier, along with [`@displaycoffee/alexandria`](https://www.npmjs.com/package/@displaycoffee/alexandria) (which includes [`@displaycoffee/common`](https://www.npmjs.com/package/@displaycoffee/common)) from [project-kit](https://github.com/displaycoffee/project-kit).

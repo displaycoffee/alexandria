@@ -5,7 +5,7 @@ import { useRef } from 'react';
 
 /* Scripts */
 import type { ContainerBodyProps, ContainerMainProps } from './scripts/container-types';
-import { useAvailableMinHeight, useBodyClass } from '@displaycoffee/scripts/hooks-next';
+import { useAvailableMinHeight, useBodyClass } from '@displaycoffee/alexandria/hooks';
 
 export const ContainerBody = (props: ContainerBodyProps) => {
 	const { defaultPrefix } = props;

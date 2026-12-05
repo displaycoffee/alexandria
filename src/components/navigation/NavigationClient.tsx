@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 
 /* Scripts */
 import type { NavigationLinkComponentProps } from './scripts/navigation-types';
-import { useViewTransition } from '@displaycoffee/scripts/hooks-next';
+import { useViewTransition } from '@displaycoffee/alexandria/hooks';
 
 export const NavigationLink = (props: NavigationLinkComponentProps) => {
 	const { className, disableTransition, href, label } = props;

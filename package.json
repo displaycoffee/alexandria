@@ -9,7 +9,7 @@
 	"homepage": "https://alexandria.display.coffee",
 	"scripts": {
 		"generate:icons": "alexandria icons",
-		"generate:tokens": "tokens-generate",
+		"generate:tokens": "alexandria tokens",
 		"dev": "alexandria dev",
 		"build": "npm run generate:tokens && npm run generate:icons && next build",
 		"start": "next start",
@@ -17,8 +17,6 @@
 		"lint": "eslint \"src/**/*.{js,jsx,ts,tsx}\" --quiet"
 	},
 	"devDependencies": {
-		"@displaycoffee/styles": "^1.0.1",
-		"@displaycoffee/tokens": "^2.0.0",
 		"@iconify-json/lucide": "^1.2.135",
 		"@types/node": "^26.6.4",
 		"@types/react": "^19.3.0",
@@ -34,8 +32,7 @@
 		"typescript-eslint": "^8.70.0"
 	},
 	"dependencies": {
-		"@displaycoffee/alexandria": "^1.0.0",
-		"@displaycoffee/scripts": "^2.1.0",
+		"@displaycoffee/alexandria": "^2.0.0",
 		"@iconify/react": "^6.0.2",
 		"next": "16.3.8",
 		"react": "^19.3.0",
