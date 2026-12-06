@@ -151,7 +151,7 @@
 		padding-#{$forms-choice-align}: $forms-choice-size + $forms-choice-horizontal + $forms-choice-spacing;
 		display: block;
 		.icon-wrapper {
-			@include mixins.sizing($forms-choice-size, $forms-choice-size);
+			@include mixins.sizing($forms-choice-size);
 			@include mixins.position($top: $forms-choice-vertical);
 			#{$forms-choice-align}: $forms-choice-horizontal;
 			padding: 2px;
@@ -160,7 +160,7 @@
 				border: $forms-choice-border-width solid $forms-choice-color-02;
 			}
 			.icon {
-				@include mixins.sizing(100%, 100%);
+				@include mixins.sizing(100%);
 				visibility: hidden;
 			}
 		}
@@ -332,7 +332,7 @@
 		}
 	}
 	.input-color {
-		@include mixins.sizing($forms-input-color-type-size, $forms-input-color-type-size);
+		@include mixins.sizing($forms-input-color-type-size);
 		background-color: $forms-input-color-01;
 		border: 0;
 		cursor: pointer;
@@ -481,7 +481,7 @@
 				transition: transform 0.35s ease;
 				&:after {
 					content: '';
-					@include mixins.sizing(100%, 100%);
+					@include mixins.sizing(100%);
 					background-color: $forms-toggle-color-03;
 					border-radius: 50%;
 				}
