@@ -1,4 +1,4 @@
-# Alexandria - version 0.1.0
+# Alexandria - version 1.5.0
 
 Next.js-based template to create projects. Like [Burmecia](https://github.com/displaycoffee/burmecia), its React / Vite sibling, it contains very basic styles so that the template may be used as a boilerplate to create something better. [Preview here.](https://alexandria.display.coffee)
 

@@ -12,7 +12,7 @@ import type { ImageProps, ImageAttributesType, ImageErrorType, WrapperAttributes
 import { image as imageUtils } from './scripts/image';
 
 export const Image = (props: ImageProps) => {
-	const { alt, hasBg, hasLazy, hasWrapper = true, height, image, imageClass, width, wrapperClasses } = props;
+	const { alt, hasBg, hasLazy, hasWrapper = true, height, image, imageClass, width, wrapperClasses, wrapperElement: Wrapper = 'figure' } = props;
 	const wrapperPrefix = 'image-wrapper';
 	const isBg = hasWrapper && hasBg;
 	const isFluid = hasWrapper && wrapperClasses?.includes('fluid');
@@ -82,9 +82,9 @@ export const Image = (props: ImageProps) => {
 	}
 
 	return hasWrapper ? (
-		<div {...wrapperAttributes}>
+		<Wrapper {...wrapperAttributes}>
 			<NextImage {...imageAttributes} src={src} alt={altText} />
-		</div>
+		</Wrapper>
 	) : (
 		<NextImage {...imageAttributes} src={src} alt={altText} />
 	);
