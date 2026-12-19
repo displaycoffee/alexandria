@@ -14,7 +14,8 @@ export const Icon = (props: IconsProps) => {
 	const iconClass = 'icon-wrapper';
 
 	// Create icon classes
-	const iconClasses = [iconClass, `${iconClass}-${name}`];
+	// Leave the set prefix out of the class (e.g. iconset:sun → icon-wrapper-sun), since a colon isn't valid in a plain class selector
+	const iconClasses = [iconClass, `${iconClass}-${name.split(':').pop()}`];
 	if (size) iconClasses.push(`${iconClass}-${size}`);
 
 	return (
