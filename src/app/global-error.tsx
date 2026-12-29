@@ -14,18 +14,20 @@ export default function GlobalError({ retry }: AppErrorProps) {
 			<body>
 				<title>Something went wrong</title>
 
-				<div className="container">
-					<main id="main-content" className="main">
-						<div className="main-layout flex-wrap">
-							<ContainerFull>
-								<Alert>
-									<p>
-										Something went wrong. <Button label={'Try again'} variant={'link'} onClick={() => retry()} />.
-									</p>
-								</Alert>
-							</ContainerFull>
-						</div>
-					</main>
+				<div id="index" tabIndex={-1}>
+					<div className="container">
+						<main id="main-content" className="main">
+							<div className="main-layout flex-wrap">
+								<ContainerFull>
+									<Alert>
+										<p>
+											Something went wrong. <Button label={'Try again'} variant={'link'} onClick={() => retry()} />.
+										</p>
+									</Alert>
+								</ContainerFull>
+							</div>
+						</main>
+					</div>
 				</div>
 			</body>
 		</html>
