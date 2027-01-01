@@ -44,8 +44,5 @@
 	},
 	"bugs": {
 		"url": "https://github.com/displaycoffee/alexandria/issues"
-	},
-	"browserslist": [
-		"last 2 versions"
-	]
+	}
 }
